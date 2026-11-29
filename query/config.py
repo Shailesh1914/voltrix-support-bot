@@ -23,8 +23,9 @@ from dotenv import dotenv_values
 # --- Fixed spec values --------------------------------------------------------
 
 # The ONE config setting for the escalation threshold (spec 02,
-# decision 1). NOT YET SET: Shailesh chooses it at Step 9 and records it
-# in spec 02 as "Value: <number>". Never choose or change it here alone.
+# decision 1). The value is set in spec 02 ("Value: 0.60"): Shailesh chose
+# it at Step 9 on 2026-10-18 from the Part C sweep (calibration set only).
+# Never choose or change it here alone.
 ESCALATION_THRESHOLD: float | None = 0.60
 
 # Generation model via the Anthropic API (spec 02, Processing step 7 and
